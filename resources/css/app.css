@@ -1,0 +1,37 @@
+@import 'sweetalert2/dist/sweetalert2.min.css';
+@import 'select2/dist/css/select2.min.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Responsive table styles */
+@layer components {
+    .table {
+        @apply w-full text-sm;
+    }
+    .table th,
+    .table td {
+        @apply px-3 py-2 text-left;
+    }
+    .card {
+        @apply bg-white rounded-lg shadow overflow-hidden;
+    }
+    .card-body {
+        @apply p-4;
+    }
+}
+
+/* Mobile-specific overrides */
+@media (max-width: 767px) {
+    .table th,
+    .table td {
+        padding: 0.5rem 0.5rem;
+        font-size: 0.75rem;
+    }
+    .container {
+        max-width: 100% !important;
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+}

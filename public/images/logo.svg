@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="32" fill="#21a179"/>
+  <!-- Shopping bag -->
+  <g transform="translate(128,135)" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bag body -->
+    <path d="M-50,0 L-40,-50 L40,-50 L50,0 L50,45 C50,52 45,55 40,55 L-40,55 C-45,55 -50,52 -50,45 Z" fill="rgba(255,255,255,0.15)"/>
+    <!-- Bag handles -->
+    <path d="M-18,-50 C-18,-75 18,-75 18,-50" fill="none"/>
+    <!-- Food items (apple shape) -->
+    <circle cx="-15" cy="10" r="14" fill="rgba(255,255,255,0.3)" stroke="white" stroke-width="3"/>
+    <circle cx="15" cy="10" r="14" fill="rgba(255,255,255,0.3)" stroke="white" stroke-width="3"/>
+    <path d="M-5,-3 C-3,-10 3,-10 5,-3" stroke="white" stroke-width="2.5" fill="none"/>
+    <!-- Leaf -->
+    <path d="M0,-5 C5,-15 12,-12 8,-5" fill="rgba(255,255,255,0.5)" stroke="white" stroke-width="2"/>
+  </g>
+  <!-- Text -->
+  <text x="128" y="215" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="white" font-weight="700" letter-spacing="2">FUODZ</text>
+</svg>

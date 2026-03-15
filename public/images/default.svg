@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="16" fill="#f3f4f6"/>
+  <g transform="translate(128,110)" fill="none" stroke="#9ca3af" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Food plate / bowl -->
+    <ellipse cx="0" cy="20" rx="55" ry="18" fill="#e5e7eb" stroke="#9ca3af"/>
+    <path d="M-55,20 C-55,20 -50,-15 0,-15 C50,-15 55,20 55,20" fill="#e5e7eb"/>
+    <!-- Steam lines -->
+    <path d="M-15,-30 C-15,-40 -5,-40 -5,-50" stroke-width="3" fill="none"/>
+    <path d="M5,-25 C5,-35 15,-35 15,-45" stroke-width="3" fill="none"/>
+    <path d="M-5,-28 C-5,-38 5,-38 5,-48" stroke-width="3" fill="none"/>
+    <!-- Fork -->
+    <g transform="translate(-35,-10) rotate(-30)">
+      <line x1="0" y1="0" x2="0" y2="-35" stroke-width="3"/>
+      <line x1="-4" y1="-35" x2="-4" y2="-25" stroke-width="2"/>
+      <line x1="0" y1="-35" x2="0" y2="-25" stroke-width="2"/>
+      <line x1="4" y1="-35" x2="4" y2="-25" stroke-width="2"/>
+    </g>
+    <!-- Knife -->
+    <g transform="translate(35,-10) rotate(30)">
+      <line x1="0" y1="0" x2="0" y2="-35" stroke-width="3"/>
+      <path d="M0,-35 C6,-35 6,-20 0,-20" fill="#d1d5db" stroke-width="2"/>
+    </g>
+  </g>
+  <text x="128" y="175" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#9ca3af" font-weight="500">No Image</text>
+</svg>
